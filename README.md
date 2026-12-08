@@ -7,6 +7,15 @@ moves, one move at a time, with an animated 3D cube.
 Everything runs on your own computer. There are no accounts, no API keys and
 nothing to pay for. The camera picture never leaves the browser tab.
 
+**Try it:** https://giri-varshith.github.io/Rubiks-Cube-Solver/ (add `?demo=1` to
+the address to try it without a camera or a cube).
+
+| 1. Scan | 2. Check colours | 3. Solve |
+|---|---|---|
+| ![The scan screen with all six faces captured](docs/screenshots/scan.jpg) | ![The check screen, each photo beside the colours read from it](docs/screenshots/check.jpg) | ![The solve screen with the 3D cube and the list of moves](docs/screenshots/solve.jpg) |
+
+The screenshots are from demo mode, which shows computer-generated faces.
+
 ## On your phone (or any device)
 
 The app is published at **https://giri-varshith.github.io/Rubiks-Cube-Solver/**.
